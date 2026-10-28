@@ -237,14 +237,18 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #666666;
-  font-family: var(--font-heading);
-  font-size: 14pt;
-  font-weight: 500;
   margin: 20px 0 40px 0;
-  text-align: center;
-  padding: 20px;
   box-sizing: border-box;
+  overflow: hidden; /* Garante que a imagem não vaze o container nos cantos */
+  position: relative;
+}
+
+/* Ajuste específico para a imagem preencher o box perfeitamente */
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Recorta e adapta a imagem sem distorcer as proporções */
+  object-position: center; /* Mantém o foco no centro da imagem ao redimensionar */
 }
 
 /* SUMÁRIO NO TOPO */
@@ -621,10 +625,10 @@ a {
 <!-- Área do Documento -->
 <main class="content-container">
 
-  <!-- Imagem Banner Principal Placeholder -->
+  <!-- Banner de Destaque (Hero) com Imagem Integrada -->
   <div class="hero-box">
-    Gerar Imagem Por IA que represente a coletânea de projetos de LEIs para MAUÁ
-  </div>
+    <img src="./images/capa.jpg" alt="Perspectiva artística ampla de um masterplan urbano sustentável integrado à natureza. À esquerda, um veículo leve sobre trilhos elétrico (VLT) circula em uma via gramada. O centro é cortado por caminhos de pedestres e ciclovias em decks de madeira e concreto, onde pessoas caminham e pedalam entre um parque linear com ipês coloridos e lagos ornamentais com vegetação de transição hídrica." class="hero-image"/>
+</div>
 
   <!-- Sumário do Topo -->
   <section class="summary-block" id="top-summary-block">
