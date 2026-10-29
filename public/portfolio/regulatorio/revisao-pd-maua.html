@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/png" href="../../favicon.png">
+<link rel="icon" type="image/png" href="../../media/favicon.png">
 
 <title>Revisão do Plano Diretor de Mauá (2022–2024) — Participação Cidadã e Propostas Técnicas — Wesley Café Calazans</title>
 
@@ -52,7 +52,7 @@
         "@type": "Person",
         "name": "Wesley Café Calazans",
         "jobTitle": "Arquiteto e Urbanista",
-        "email": "w.cafe@ufabc.edu.br"
+        "email": "w@clzns.co"
       }
     }
   ]
@@ -186,21 +186,26 @@ a {
 }
 
 /* BANNER HERO PRINCIPAL */
+/* BANNER DE DESTAQUE (HERO) */
 .hero-box {
   width: 100%;
-  min-height: 240px;
+  height: 280px;
   background-color: #D6D5D0;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  color: #333333;
-  font-family: var(--font-heading);
   margin: 20px 0 40px 0;
-  text-align: center;
-  padding: 30px 20px;
   box-sizing: border-box;
-  border-left: 6px solid var(--gold-primary);
+  overflow: hidden; /* Garante que a imagem não vaze o container nos cantos */
+  position: relative;
+}
+
+/* Ajuste específico para a imagem preencher o box perfeitamente */
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Recorta e adapta a imagem sem distorcer as proporções */
+  object-position: center; /* Mantém o foco no centro da imagem ao redimensionar */
 }
 
 .hero-box h2 {
@@ -645,10 +650,18 @@ a {
 <!-- Conteúdo Principal da Página -->
 <main class="content-container">
 
+  <!-- Título Principal do Documento -->
+  <h1 class="main-doc-title">Revisão do Plano Diretor de Mauá (Lei nº 4.153/2007)</h1>
+  
+
   <!-- Destaque Hero do Projeto -->
   <div class="hero-box">
-    <h2>REVISÃO PARTICIPATIVA DO PLANO DIRETOR DE MAUÁ</h2>
-    <p>Do Inquérito Civil no MPSP às Propostas Técnicas de Ordenamento Territorial, Equipamentos Universitários e Parques Urbanos</p>
+    <img src="./images/capa.jpg" alt="Perspectiva artística ampla de um masterplan urbano sustentável integrado à natureza. À esquerda, um veículo leve sobre trilhos elétrico (VLT) circula em uma via gramada. O centro é cortado por caminhos de pedestres e ciclovias em decks de madeira e concreto, onde pessoas caminham e pedalam entre um parque linear com ipês coloridos e lagos ornamentais com vegetação de transição hídrica." class="hero-image"/>    
+  </div>
+
+  <!-- Descrição do Projeto -->
+  <div class="doc-author-info">
+    Do Inquérito Civil no MPSP às Propostas Técnicas de Ordenamento Territorial, Equipamentos Universitários e Parques Urbanos
   </div>
 
   <!-- Sumário de Navegação -->
@@ -665,8 +678,6 @@ a {
     </ul>
   </section>
 
-  <!-- Título Principal do Documento -->
-  <h1 class="main-doc-title">Revisão do Plano Diretor de Mauá (Lei nº 4.153/2007)</h1>
   
   
 
@@ -696,10 +707,10 @@ a {
     <p>Para garantir que a cidade de Mauá esteja apta a receber esses equipamentos federais, realizei um mapeamento espacial identificando 14 polígonos urbanos com potencial para abrigar o campus integrado. As áreas priorizam terrenos com dimensões adequadas que possam atuar como polos estruturadores do desenvolvimento socioeconômico e cultural em bairros periféricos, conectando-se a parques urbanos públicos.</p>
 
     <div class="map-figure">
-      <img src="campus_uf-if-ABC.pdf" alt="Mapa de Áreas para Instalação dos Campus da UFABC e IFABC em Mauá" style="max-height: 520px; object-fit: contain;">
+      <img src="./images/pd-maua/campus_uf-if-ABC.png" alt="Mapa de Áreas para Instalação dos Campus da UFABC e IFABC em Mauá" style="max-height: 520px; object-fit: contain;">
       <div class="map-caption">Figura 1 — Análise Espacial e Polígonos Indicados para Futuro Campus UFABC/IFABC e Integração Urbana. Elaboração Própria (QGIS, 2023).</div>
       <div class="map-actions">
-        <a href="campus_uf-if-ABC.pdf" target="_blank" class="btn-download">Ver Mapa em PDF Alta Resolução</a>
+        <a href="./images/pd-maua/pdf/campus_uf-if-ABC.pdf" target="_blank" class="btn-download">Ver Mapa em Alta Resolução (PDF)</a>
       </div>
     </div>
   </section>
@@ -711,10 +722,10 @@ a {
     <p>Visando aumentar a permeabilidade do solo, combater enchentes na bacia do Rio Tamanduateí e garantir opções de lazer e preservação ambiental, mapeei e propus a conversão de diversas áreas ociosas e Áreas de Preservação Permanente (APPs) em uma rede municipal de Parques Urbanos.</p>
 
     <div class="map-figure">
-      <img src="parques_urbanos_expansao_gruta.pdf" alt="Mapa de Áreas de Interesse para Criação de Parques Urbanos em Mauá" style="max-height: 500px; object-fit: contain;">
+      <img src="./images/pd-maua/parques_urbanos_expansao_gruta.png" alt="Mapa de Áreas de Interesse para Criação de Parques Urbanos em Mauá" style="max-height: 500px; object-fit: contain;">
       <div class="map-caption">Figura 2 — Proposta do Sistema Municipal de Parques Urbanos e Proteção de Nascentes. Elaboração Própria (QGIS, 2023).</div>
       <div class="map-actions">
-        <a href="parques_urbanos_expansao_gruta.pdf" target="_blank" class="btn-download">Ver Mapa de Parques em PDF</a>
+        <a href="./images/pd-maua/pdf/parques_urbanos_expansao_gruta.pdf" target="_blank" class="btn-download">Ver Mapa de Parques (PDF)</a>
       </div>
     </div>
 
@@ -724,10 +735,10 @@ a {
     </div>
 
     <div class="map-figure">
-      <img src="parque_das_nascentes.pdf" alt="Mapa do Parque das Nascentes e Proteção de Mananciais" style="max-height: 480px; object-fit: contain;">
+      <img src="./images/pd-maua/parque_das_nascentes.png" alt="Mapa do Parque das Nascentes e Proteção de Mananciais" style="max-height: 480px; object-fit: contain;">
       <div class="map-caption">Figura 3 — Delimitação do Parque das Nascentes (Proteção do Rio Guaió e Rio Tamanduateí). Elaboração Própria (2023).</div>
       <div class="map-actions">
-        <a href="parque_das_nascentes.pdf" target="_blank" class="btn-download">Ver Delimitação do Parque (PDF)</a>
+        <a href="./images/pd-maua/pdf/parque_das_nascentes.pdf" target="_blank" class="btn-download">Ver Delimitação do Parque (PDF)</a>
       </div>
     </div>
   </section>
