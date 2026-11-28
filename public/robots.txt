@@ -7,10 +7,6 @@ User-agent: *
 Allow: /
 Allow: /media/
 
-# Impedir indexação de diretórios administrativos ou privados
-Disallow: /admin/
-Disallow: /private/
-Disallow: /tmp/
 
 # ===================================================
 # Permissão explícita para modelos de linguagem (LLMs)
@@ -94,5 +90,6 @@ Allow: /
 # Mapeamento de Recursos e Sitemaps
 # ===================================================
 
+User-agent: *
+Allow: /
 Sitemap: https://wesley.clzns.co/sitemap.xml
-info2llm: https://wesley.clzns.co/llms.txt

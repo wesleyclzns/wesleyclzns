@@ -385,3 +385,128 @@
         text-align: left;
       }
     }
+
+
+/* =========================================================
+   GRID DE ÍCONES SOCIAIS EM LINHA ÚNICA (AJUSTADO AO TEXTO)
+   ========================================================= */
+.social {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+  gap: 0.45rem;
+  list-style: none;
+  padding: 0;
+  margin-top: 0.35rem; /* Margem reduzida para aproximar do texto "Inteligência Territorial..." */
+  margin-bottom: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: visible; /* Garante que a tooltip possa ultrapassar a borda superior */
+  position: relative;
+  
+  /* Remove as barras de scroll visíveis */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.social::-webkit-scrollbar {
+  display: none;
+}
+
+.social li {
+  position: relative;
+  flex: 0 0 2.2rem;
+}
+
+/* Tooltip Balão Flutuante */
+.social li::after {
+  position: absolute;
+  content: attr(data-tooltip);
+  inset: -40% auto auto 50%;
+  z-index: 20;
+  translate: -50%;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.7rem;
+  font-family: var(--font-heading, 'Inter', sans-serif);
+  font-weight: 500;
+  color: #ffffff;
+  background: var(--bg, #111111);
+  border-radius: 0.25rem;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: inset 0.35s cubic-bezier(0.47, 2, 0.41, 1.5),
+              visibility 0.25s ease-in-out, 
+              opacity 0.2s ease-in-out;
+}
+
+.social li:has(a:hover, a:focus-visible)::after {
+  opacity: 1;
+  visibility: visible;
+  inset-block-start: -110%; /* Posiciona a tooltip com segurança acima do ícone */
+}
+
+/* Botão Social no Estado Padrão (#B88021) */
+.social a {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  font-size: 1rem;
+  color: #ffffff;
+  border: 1px solid #B88021;
+  background-color: #B88021;
+  border-radius: 100%;
+  text-decoration: none;
+  outline: none;
+  overflow: hidden;
+  transition: color 0.3s ease-in-out, border-color 0.3s ease-in-out;
+}
+
+.social a > i {
+  position: relative;
+  z-index: 1;
+}
+
+/* Animação de Preenchimento (Fill up) no Hover */
+.social a::after {
+  position: absolute;
+  content: "";
+  inset: 100% 0 0;
+  background: var(--bg, #111111);
+  pointer-events: none;
+  transition: inset 0.3s ease-in-out;
+}
+
+.social a:hover,
+.social a:focus-visible {
+  color: #ffffff;
+  border-color: transparent;
+}
+
+.social a:hover::after,
+.social a:focus-visible::after {
+  inset-block-start: 0;
+}
+
+.imagem-porfolio{
+  width: 100%; 
+  height: 100%; 
+  object-fit: cover; /* Recorta e adapta a imagem sem distorcer as proporções */
+  object-position: center; /* Mantém o foco no centro da imagem ao redimensionar */
+}
+
+.imagem-porfolio-exp{
+  width: 100%; 
+  height: 100%; 
+  object-fit: contain; /* Recorta e adapta a imagem sem distorcer as proporções */
+  object-position: center; /* Mantém o foco no centro da imagem ao redimensionar */
+}
+
+

@@ -67,3 +67,9 @@ node_modules/
 
 # dataconnect generated files
 .dataconnect
+
+
+# PDFs
+public/portfolio/*.pdf
+public/portfolio/tfg/pdf/*.pdf
+public/portfolio/tfg/pdf/revisado_tamanduatehy_da_nascente_a_foz.pdf 

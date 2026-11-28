@@ -5,12 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Wesley Café Calazans - Arquiteto, Urbanista & Designer</title>
 
+  <meta name="msvalidate.01" content="C0FD29E6C9FF625668B0FBD960E096E9" />
+
+  <!-- Font Awesome 6.7.2 CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
   <!-- LLMS -->
-<link rel="help" type="text/markdown" href="https://clzns.co/llms.txt" title="Contexto para LLMs e IAs" />
+  <link rel="help" type="text/markdown" href="https://wesley.clzns.co/llms.txt" title="Contexto para LLMs e IAs" />
 
   <!-- Tag de palavras-chave diretas -->
-  <meta name="keywords" content="Wesley Café Calazans, Wesley Calazans, Arquiteto Mauá, Urbanista São Paulo, Inteligência Territorial, Planejamento Urbano, EVTL, Café A&U, CLZNS Co.">
-  <meta name="referrer" content="unsafe-url">
+  <meta name="keywords" content="Wesley Café Calazans, Wesley Café, Wesley Calazans, Café Calazans, Arquiteto Mauá, Urbanista São Paulo, Inteligência Territorial, Planejamento Urbano, EVTL, Café A&U, CLZNS Co., WCC">
+
   <!-- Meta Description com palavras-chave integradas em texto corrido -->
   <meta name="description" content="Portfólio e currículo de Wesley Café Calazans. Arquiteto e urbanista em Mauá e São Paulo.">
 
@@ -42,7 +47,7 @@
 
   <link rel="icon" type="image/png" href="./media/favicon.png">
   <link rel="canonical" href="https://wesley.clzns.co/" />
-
+  <meta name="robots" content="index, follow">
 
 <!-- Schema Markup -->
   <script type="application/ld+json">
@@ -193,6 +198,13 @@
   </script>
 <!-- Schema Markup -->
 
+<!-- Analytics -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MLB45ZNT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   
   <link rel="stylesheet" href="style.css">
 
@@ -201,6 +213,7 @@
 
   <div class="main-wrapper">
     <div class="container">
+      
       <!-- NAVBAR -->
       <header class="header-nav">
         <nav>
@@ -208,6 +221,7 @@
             <li><a href="#sobre">Sobre</a></li>
             <li><a href="#curriculo">Currículo</a></li>
             <li><a href="#contato">Contato</a></li>
+            <li><a href="./links.html">Links</a></li>
           </ul>
         </nav>
       </header>
@@ -218,16 +232,40 @@
            <img src="./media/wesley_cafe_calazans - wesleyclzns.svg" alt="Wesley Café Calazans"> 
             <!-- <span class="avatar-placeholder">WC</span> -->
         </div>
+
         <div class="profile-title-block">
           <h1 class="profile-name">WESLEY CAFÉ CALAZANS</h1>
           <h2 class="profile-subtitle">arquiteto & urbanista & designer</h2>
           <p class="profile-role">Inteligência Territorial & Planejamento Urbano</p>
-          <div class="social-icons">
-            <a href="https://www.linkedin.com/in/wesleyclzns" target="_blank" class="social-btn" title="LinkedIn">in</a>
-            <a href="https://www.behance.net/wesleyclzns" target="_blank" class="social-btn" title="Behance">Be</a>
-            <a href="https://github.com/wesleyclzns" target="_blank" class="social-btn" title="GitHub">GH</a>
-            <a href="mailto:w@clzns.co" class="social-btn" title="E-mail">✉</a>
-          </div>
+          
+          <!-- NOVOS ÍCONES SOCIAIS COM EFEITO HOVER E TOOLTIP -->
+          <ul class="social">
+            <ul class="social">
+              <li data-tooltip="LinkedIn" style="--bg: #0A66C2;">
+                <a href="https://www.linkedin.com/in/wesleyclzns" target="_blank" aria-label="LinkedIn">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+              </li>
+
+              <li data-tooltip="Behance" style="--bg: #1769FF;">
+                <a href="https://www.behance.net/wesleyclzns" target="_blank" aria-label="Behance">
+                  <i class="fa-brands fa-behance"></i>
+                </a>
+              </li>
+
+              <li data-tooltip="GitHub" style="--bg: #24292E;">
+                <a href="https://github.com/wesleyclzns" target="_blank" aria-label="GitHub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </li>
+
+              <li data-tooltip="E-mail Directo" style="--bg: #8B0000;">
+                <a href="mailto:w@clzns.co" aria-label="E-mail">
+                  <i class="fa-solid fa-envelope"></i>
+                </a>
+              </li>
+          </ul>
+
         </div>
       </section>
 
@@ -244,6 +282,37 @@
         <h3 class="section-title">Portfolio</h3>
         <div class="cards-grid">
 
+          <div class="enterprise-card" onclick="window.location.href='./portfolio/tfg/fau-uam.html';" style="cursor: pointer;">
+            <div class="card-details" style="width: 100%;">
+              <h4 style="color: #B8860B; display: flex; align-items: center; gap: 8px;">
+                <span style="display: inline-block; width: 14px; height: 14px; background-color: #B8860B;"></span>
+                TAMANDUATEHY DA NASCENTE A FOZ / TFG
+              </h4>
+              <div class="portfolio-img-placeholder" style="width: 100%; height: 140px; background-color: #EFEFEF; display: flex; align-items: center; justify-content: center; margin: 12px 0; color: #888888; font-size: 11pt; font-weight: 500;">
+                <img class="imagem-porfolio" src="./portfolio/tfg/imagens/capa_tamanduatehy.png" alt="" style="width: 100%;  height: 100%; object-fit: cover; object-position: center;">
+              </div>
+              <p style="font-size: 9.5pt; line-height: 1.4; color: #444444;">
+                Trabalho Final de Graduação (TFG) • Arquitetura e Urbanismo • UAM (2019)
+              </p>
+            </div>
+          </div>
+
+          <div class="enterprise-card" onclick="window.location.href='./portfolio/mobilidade/citabc.html';" style="cursor: pointer;">
+            <div class="card-details" style="width: 100%;">
+              <h4 style="color: #B8860B; display: flex; align-items: center; gap: 8px;">
+                <span style="display: inline-block; width: 14px; height: 14px; background-color: #B8860B;"></span>
+                METRO DO ABC - CITABC / Mobilidade Urbana
+              </h4>
+              <div class="portfolio-img-placeholder" style="width: 100%; height: 140px; background-color: #EFEFEF; display: flex; align-items: center; justify-content: center; margin: 12px 0; color: #888888; font-size: 11pt; font-weight: 500;">
+                <img class="imagem-porfolio-exp" src="./portfolio/mobilidade/imagens/citabc/citabc_logo.png" alt="" style="width: 100%;  height: 100%; object-fit: contain; object-position: center;">
+              </div>
+              <p style="font-size: 9.5pt; line-height: 1.4; color: #444444;">
+                A reinvenção da mobilidade urbana no ABC: o transporte que integra pessoas, natureza e desenvolvimento, aproximando distâncias e integrando paisagens.
+              </p>
+            </div>
+          </div>
+
+
           <div class="enterprise-card" onclick="window.location.href='./portfolio/regulatorio/maua_projetos_lei.html';" style="cursor: pointer;">
             <div class="card-details" style="width: 100%;">
               <h4 style="color: #B8860B; display: flex; align-items: center; gap: 8px;">
@@ -251,7 +320,7 @@
                 COLETÂNEA LEGISLATIVA / MAUÁ
               </h4>
               <div class="portfolio-img-placeholder" style="width: 100%; height: 140px; background-color: #EFEFEF; display: flex; align-items: center; justify-content: center; margin: 12px 0; color: #888888; font-size: 11pt; font-weight: 500;">
-                IMG
+                <img class="imagem-porfolio" src="./portfolio/regulatorio/images/capa.jpg" alt="" style="width: 100%;  height: 100%; object-fit: cover; object-position: center;">
               </div>
               <p style="font-size: 9.5pt; line-height: 1.4; color: #444444;">
                 Coletânea de 17 Projetos de Lei e propostas de políticas públicas elaboradas para a Cidade de Mauá, abordando resiliência climática, mobilidade ativa e inovação urbana.
@@ -266,40 +335,10 @@
                 REVISÃO PLANO DIRETOR / MAUÁ
               </h4>
               <div class="portfolio-img-placeholder" style="width: 100%; height: 140px; background-color: #EFEFEF; display: flex; align-items: center; justify-content: center; margin: 12px 0; color: #888888; font-size: 11pt; font-weight: 500;">
-                IMG
+                <img class="imagem-porfolio" src="./portfolio/regulatorio/images/pd-maua/capa_pd_maua.jpg"  alt="" style="width: 100%;  height: 100%; object-fit: cover; object-position: center;">
               </div>
               <p style="font-size: 9.5pt; line-height: 1.4; color: #444444;">
                 Atuação cidadã e técnica na revisão do Plano Diretor de Mauá: fiscalização via MPSP, mapeamento no QGIS de novos campus da UFABC/IFABC e criação do Parque das Nascentes.
-              </p>
-            </div>
-          </div>
-
-          <div class="enterprise-card" onclick="window.location.href='https://www.behance.net/gallery/103529007/Extrato-de-cashbak';" style="cursor: pointer;">
-            <div class="card-details" style="width: 100%;">
-              <h4 style="color: #B8860B; display: flex; align-items: center; gap: 8px;">
-                <span style="display: inline-block; width: 14px; height: 14px; background-color: #B8860B;"></span>
-                DESIGN SYSTEM & UI/UX / DIGITAL
-              </h4>
-              <div class="portfolio-img-placeholder" style="width: 100%; height: 140px; background-color: #EFEFEF; display: flex; align-items: center; justify-content: center; margin: 12px 0; color: #888888; font-size: 11pt; font-weight: 500;">
-                IMG
-              </div>
-              <p style="font-size: 9.5pt; line-height: 1.4; color: #444444;">
-                Prototipagem de alta fidelidade e arquitetura de informação para plataformas complexas, sistemas de BI/SIG e interfaces de produtos digitais.
-              </p>
-            </div>
-          </div>
-
-          <div class="enterprise-card" onclick="window.location.href='./portfolio/mobilidade/citabc.html';" style="cursor: pointer;">
-            <div class="card-details" style="width: 100%;">
-              <h4 style="color: #B8860B; display: flex; align-items: center; gap: 8px;">
-                <span style="display: inline-block; width: 14px; height: 14px; background-color: #B8860B;"></span>
-                METRO DO ABC - CITABC / Mobilidade Urbana
-              </h4>
-              <div class="portfolio-img-placeholder" style="width: 100%; height: 140px; background-color: #EFEFEF; display: flex; align-items: center; justify-content: center; margin: 12px 0; color: #888888; font-size: 11pt; font-weight: 500;">
-                IMG
-              </div>
-              <p style="font-size: 9.5pt; line-height: 1.4; color: #444444;">
-                A reinvenção da mobilidade urbana no ABC: o transporte que integra pessoas, natureza e desenvolvimento, aproximando distâncias e integrando paisagens.
               </p>
             </div>
           </div>

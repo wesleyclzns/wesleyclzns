@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="./media/favicon.png">
+
+<title>Links & Perfis Oficiais — Wesley Café Calazans</title>
+
+<!-- Metadados SEO & OpenGraph -->
+<meta property="og:type" content="profile" />
+<meta property="og:url" content="https://wesley.clzns.co/links.html" />
+<meta property="og:title" content="Wesley Café Calazans | Links & Perfis Oficiais" />
+<meta property="og:description" content="Central unificada de perfis profissionais, publicações acadêmicas, redes sociais e projetos de Wesley Café Calazans." />
+<meta property="og:image" content="https://wesley.clzns.co/media/wesley_cafe_calazans.svg" />
+<meta property="og:locale" content="pt_BR" />
+
+<meta name="author" content="Wesley Café Calazans" />
+<meta name="robots" content="index, follow" />
+
+<!-- Font Awesome 6.7.2 CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MWRPS63Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+<style>
+/* =========================================================
+   SISTEMA DE DESIGN — CENTRAL DE LINKS (WESLEY CAFÉ CALAZANS)
+   ========================================================= */
+:root {
+  --bg-main: #2E2E2E;
+  --card-bg: #383838;
+  --card-hover: #444444;
+  --gold-primary: #B88021;
+  --gold-hover: #D49B35;
+  --text-light: #FFFFFF;
+  --text-muted: #BBBBBB;
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-light);
+  font-family: var(--font-body);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 20px;
+  line-height: 1.5;
+}
+
+.links-wrapper {
+  width: 100%;
+  max-width: 640px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Cabeçalho do Perfil */
+.profile-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.avatar-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 3px solid var(--gold-primary);
+  object-fit: cover;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+  margin-bottom: 16px;
+  background-color: #222;
+}
+
+.profile-name {
+  font-family: var(--font-heading);
+  font-size: 16pt;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--text-light);
+  margin-bottom: 4px;
+}
+
+.profile-title {
+  font-family: var(--font-heading);
+  font-size: 10.5pt;
+  font-weight: 500;
+  color: var(--gold-primary);
+  text-transform: lowercase;
+  margin-bottom: 8px;
+}
+
+.profile-bio {
+  font-size: 9.5pt;
+  color: var(--text-muted);
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* Estilo do link do cabeçalho */
+.profile-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: opacity 0.2s ease;
+}
+
+.profile-link:hover {
+  opacity: 0.9;
+}
+
+/* =========================================================
+   GRID DE ÍCONES SOCIAIS (COR PADRÃO #B88021 E HOVER EFFECT)
+   ========================================================= */
+.social-container {
+  width: 100%;
+  margin: 20px 0 32px 0;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+.social li {
+  position: relative;
+  flex-basis: 2.6rem;
+}
+
+/* Tooltip Balão Flutuante */
+.social li::after {
+  position: absolute;
+  content: attr(data-tooltip);
+  inset: -45% auto auto 50%;
+  z-index: 10;
+  translate: -50%;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.75rem;
+  font-family: var(--font-heading, 'Inter', sans-serif);
+  font-weight: 500;
+  color: #ffffff;
+  background: var(--bg, #111111);
+  border-radius: 0.25rem;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: inset 0.35s cubic-bezier(0.47, 2, 0.41, 1.5),
+              visibility 0.25s ease-in-out, 
+              opacity 0.2s ease-in-out;
+}
+
+.social li:has(a:hover, a:focus-visible)::after {
+  opacity: 1;
+  visibility: visible;
+  inset-block-start: -75%;
+}
+
+/* Botão Social no Estado Padrão (#B88021) */
+.social a {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  aspect-ratio: 1;
+  font-size: 1.15rem;
+  color: #ffffff;
+  border: 1px solid #B88021;
+  background-color: #B88021;
+  border-radius: 100%;
+  text-decoration: none;
+  outline: none;
+  overflow: hidden;
+  transition: color 0.3s ease-in-out, border-color 0.3s ease-in-out;
+}
+
+.social a > i {
+  position: relative;
+  z-index: 1;
+}
+
+/* Animação de Preenchimento (Fill up) no Hover */
+.social a::after {
+  position: absolute;
+  content: "";
+  inset: 100% 0 0;
+  background: var(--bg, #111111);
+  pointer-events: none;
+  transition: inset 0.3s ease-in-out;
+}
+
+.social a:hover,
+.social a:focus-visible {
+  color: #ffffff;
+  border-color: transparent;
+}
+
+.social a:hover::after,
+.social a:focus-visible::after {
+  inset-block-start: 0;
+}
+
+/* Categorias de Links Destacados */
+.category-title {
+  font-family: var(--font-heading);
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--gold-primary);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin: 24px 0 12px 0;
+  width: 100%;
+  text-align: left;
+  border-bottom: 1px solid rgba(184, 128, 33, 0.3);
+  padding-bottom: 6px;
+}
+
+/* Lista de Links (Cartões) */
+.links-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.link-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  background-color: var(--card-bg);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-left: 4px solid var(--gold-primary);
+  border-radius: 6px;
+  color: var(--text-light);
+  text-decoration: none;
+  transition: all 0.25s ease-in-out;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.link-card:hover {
+  background-color: var(--card-hover);
+  border-left-color: var(--gold-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+.link-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.link-icon {
+  font-size: 1.25rem;
+  color: var(--gold-primary);
+  width: 24px;
+  text-align: center;
+  transition: color 0.25s;
+}
+
+.link-card:hover .link-icon {
+  color: var(--gold-hover);
+}
+
+.link-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.link-label {
+  font-family: var(--font-heading);
+  font-size: 10pt;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.link-sub {
+  font-size: 8.5pt;
+  color: var(--text-muted);
+}
+
+.arrow-icon {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  transition: transform 0.25s, color 0.25s;
+}
+
+.link-card:hover .arrow-icon {
+  transform: translateX(4px);
+  color: var(--gold-primary);
+}
+
+/* Rodapé */
+.links-footer {
+  margin-top: 48px;
+  text-align: center;
+  font-size: 9pt;
+  color: var(--text-muted);
+}
+
+.links-footer a {
+  color: var(--gold-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.links-footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 24px 16px;
+  }
+  .social {
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  .social li {
+    flex-basis: 2.3rem;
+  }
+  .social a {
+    font-size: 1rem;
+  }
+  .link-card {
+    padding: 12px 16px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="links-wrapper">
+
+ <!-- CABEÇALHO DO PERFIL COM LINKS PARA A PÁGINA INICIAL -->
+  <header class="profile-header">
+    <a href="./index.html" class="profile-link">
+      <img src="./media/wesley_cafe_calazans - wesleyclzns.svg" alt="Wesley Café Calazans" class="avatar-img" onerror="this.src='./media/favicon.png'">
+      <h1 class="profile-name">WESLEY CAFÉ CALAZANS</h1>
+      <div class="profile-title">arquiteto & urbanista & designer</div>
+    </a>
+    <p class="profile-bio">Inteligência Territorial, Planejamento Urbano, Legislação & Design Estratégico.</p>
+  </header>
+
+  <!-- GRID COMPLETO DE ÍCONES SOCIAIS INTERATIVOS (32 REDES) -->
+  <div class="social-container">
+    <ul class="social">
+      <li data-tooltip="LinkedIn" style="--bg: #0A66C2;">
+        <a href="https://www.linkedin.com/in/wesleyclzns" target="_blank" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Behance" style="--bg: #1769FF;">
+        <a href="https://www.behance.net/wesleyclzns" target="_blank" aria-label="Behance">
+          <i class="fa-brands fa-behance"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="GitHub" style="--bg: #24292E;">
+        <a href="https://github.com/wesleyclzns" target="_blank" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Bluesky" style="--bg: #3A83F7;">
+        <a href="https://bsky.app/profile/wesley.clzns.co" target="_blank" aria-label="Bluesky">
+          <i class="fa-brands fa-bluesky"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Instagram" style="--bg: linear-gradient(-45deg, #FEDA75, #FA7E1E, #D62976, #962FBF, #4F5BD5);">
+        <a href="https://www.instagram.com/wesleycafe_/" target="_blank" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="X / Twitter" style="--bg: #000000;">
+        <a href="https://x.com/wesleyclzns___" target="_blank" aria-label="X (Twitter)">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="YouTube" style="--bg: #FF0000;">
+        <a href="https://www.youtube.com/channel/UC8a80Ov8vnRGiPXYoZ57aJQ" target="_blank" aria-label="YouTube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Telegram" style="--bg: #1d87e4;">
+        <a href="https://t.me/wesleyclzns" target="_blank" aria-label="Telegram">
+          <i class="fa-brands fa-telegram"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="TikTok" style="--bg: #000000;">
+        <a href="https://www.tiktok.com/@wesleyclzns" target="_blank" aria-label="TikTok">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Threads" style="--bg: #000000;">
+        <a href="https://www.threads.com/@wesleycafe_" target="_blank" aria-label="Threads">
+          <i class="fa-brands fa-threads"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Mastodon" style="--bg: #6364FF;">
+        <a href="https://mastodon.social/@wesleyclzns" target="_blank" aria-label="Mastodon">
+          <i class="fa-brands fa-mastodon"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Reddit" style="--bg: #FF4500;">
+        <a href="https://www.reddit.com/user/wesleyclzns/" target="_blank" aria-label="Reddit">
+          <i class="fa-brands fa-reddit-alien"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Medium" style="--bg: #000000;">
+        <a href="https://medium.com/@wesleyclzns" target="_blank" aria-label="Medium">
+          <i class="fa-brands fa-medium"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Substack" style="--bg: #FF6719;">
+        <a href="https://substack.com/@wesleyclzns" target="_blank" aria-label="Substack">
+          <i class="fa-solid fa-bookmark"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="ResearchGate" style="--bg: #00CCBB;">
+        <a href="https://www.researchgate.net/profile/Wesley_Cafe_Calazans" target="_blank" aria-label="ResearchGate">
+          <i class="fa-brands fa-researchgate"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="ORCID" style="--bg: #A6CE39;">
+        <a href="https://orcid.org/0000-0002-6114-4054" target="_blank" aria-label="ORCID">
+          <i class="fa-brands fa-orcid"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Google Acadêmico" style="--bg: #4285F4;">
+        <a href="https://scholar.google.com.br/citations?user=HHLUUNIAAAAJ&hl=pt-BR" target="_blank" aria-label="Google Acadêmico">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Currículo Lattes" style="--bg: #003366;">
+        <a href="http://lattes.cnpq.br/8640528676248703" target="_blank" aria-label="Currículo Lattes">
+          <i class="fa-solid fa-id-card"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Spotify" style="--bg: #1DB954;">
+        <a href="https://open.spotify.com/user/12166459895" target="_blank" aria-label="Spotify">
+          <i class="fa-brands fa-spotify"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Unsplash" style="--bg: #000000;">
+        <a href="https://unsplash.com/pt-br/@wesleyclzns" target="_blank" aria-label="Unsplash">
+          <i class="fa-brands fa-unsplash"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Flickr" style="--bg: #FF0084;">
+        <a href="https://www.flickr.com/people/wesleycalazans/" target="_blank" aria-label="Flickr">
+          <i class="fa-brands fa-flickr"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Pinterest" style="--bg: #BD081C;">
+        <a href="https://br.pinterest.com/wesleyclzns/" target="_blank" aria-label="Pinterest">
+          <i class="fa-brands fa-pinterest-p"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="VSCO" style="--bg: #000000;">
+        <a href="https://vsco.co/wesleyclzns/gallery" target="_blank" aria-label="VSCO">
+          <i class="fa-solid fa-camera-retro"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Sketchfab 3D" style="--bg: #1CAAD9;">
+        <a href="https://sketchfab.com/wesleyclzns" target="_blank" aria-label="Sketchfab">
+          <i class="fa-solid fa-cube"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Product Hunt" style="--bg: #DA552F;">
+        <a href="https://www.producthunt.com/@wesleyclzns" target="_blank" aria-label="Product Hunt">
+          <i class="fa-brands fa-product-hunt"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Wellfound" style="--bg: #000000;">
+        <a href="https://wellfound.com/u/wesleyclzns" target="_blank" aria-label="Wellfound">
+          <i class="fa-solid fa-briefcase"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Stack Overflow" style="--bg: #F48024;">
+        <a href="https://pt.stackoverflow.com/users/171305/wesley-caf%C3%A9-calazans" target="_blank" aria-label="Stack Overflow">
+          <i class="fa-brands fa-stack-overflow"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Twitch" style="--bg: #9146FF;">
+        <a href="https://www.twitch.tv/wesleyclzns" target="_blank" aria-label="Twitch">
+          <i class="fa-brands fa-twitch"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="SlideShare" style="--bg: #0077B5;">
+        <a href="https://pt.slideshare.net/wesleycafecalazans" target="_blank" aria-label="SlideShare">
+          <i class="fa-brands fa-slideshare"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="Escavador" style="--bg: #1B2B4C;">
+        <a href="https://wesleycafecalazans.escavador.com/" target="_blank" aria-label="Escavador">
+          <i class="fa-solid fa-scale-balanced"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="IMDb" style="--bg: #F5C518;">
+        <a href="https://www.imdb.com/pt/user/p.olqsmqqz23hwsjxv2v6belrhhm" target="_blank" aria-label="IMDb">
+          <i class="fa-brands fa-imdb"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="About.me" style="--bg: #00B289;">
+        <a href="https://about.me/wesleyclzns" target="_blank" aria-label="About.me">
+          <i class="fa-solid fa-user"></i>
+        </a>
+      </li>
+
+      <li data-tooltip="E-mail Directo" style="--bg: #8B0000;">
+        <a href="mailto:w@clzns.co" aria-label="E-mail">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- SEÇÕES DE LINKS DESTACADOS -->
+  <div class="category-title">Ecossistema & Platarformas</div>
+  <div class="links-list">
+    <a href="https://wesley.clzns.co" class="link-card">
+      <div class="link-content">
+        <i class="fa-solid fa-globe link-icon"></i>
+        <div class="link-text">
+          <span class="link-label">Website Oficial & Portfólio</span>
+          <span class="link-sub">wesley.clzns.co</span>
+        </div>
+      </div>
+      <i class="fa-solid fa-chevron-right arrow-icon"></i>
+    </a>
+
+    <a href="https://arquitetura.clzns.co" target="_blank" class="link-card">
+      <div class="link-content">
+        <i class="fa-solid fa-compass-drafting link-icon"></i>
+        <div class="link-text">
+          <span class="link-label">Café Arquitetura & Urbanismo</span>
+          <span class="link-sub">Escritório técnico e projetos</span>
+        </div>
+      </div>
+      <i class="fa-solid fa-chevron-right arrow-icon"></i>
+    </a>
+
+    <a href="https://clzns.co" target="_blank" class="link-card">
+      <div class="link-content">
+        <i class="fa-solid fa-building-user link-icon"></i>
+        <div class="link-text">
+          <span class="link-label">CLZNS Co.</span>
+          <span class="link-sub">Holding & Inovação corporativa</span>
+        </div>
+      </div>
+      <i class="fa-solid fa-chevron-right arrow-icon"></i>
+    </a>
+
+    <a href="https://metropolitano.clzns.co" target="_blank" class="link-card">
+      <div class="link-content">
+        <i class="fa-solid fa-map-location-dot link-icon"></i>
+        <div class="link-text">
+          <span class="link-label">Cidadão Metropolitano Lab</span>
+          <span class="link-sub">Pesquisa de dados abertos e inteligência territorial</span>
+        </div>
+      </div>
+      <i class="fa-solid fa-chevron-right arrow-icon"></i>
+    </a>
+  </div>
+
+  <div class="category-title">Publicações & Legislação</div>
+  <div class="links-list">
+    <a href="./portfolio/regulatorio/maua_projetos_lei.html" class="link-card">
+      <div class="link-content">
+        <i class="fa-solid fa-scale-balanced link-icon"></i>
+        <div class="link-text">
+          <span class="link-label">17 Projetos de Lei para Mauá</span>
+          <span class="link-sub">Coletânea legislativa sobre clima e urbanismo</span>
+        </div>
+      </div>
+      <i class="fa-solid fa-chevron-right arrow-icon"></i>
+    </a>
+
+    <a href="./portfolio/regulatorio/revisao-pd-maua.html" class="link-card">
+      <div class="link-content">
+        <i class="fa-solid fa-file-contract link-icon"></i>
+        <div class="link-text">
+          <span class="link-label">Revisão do Plano Diretor de Mauá</span>
+          <span class="link-sub">Inquérito MPSP, UFABC e Parque das Nascentes</span>
+        </div>
+      </div>
+      <i class="fa-solid fa-chevron-right arrow-icon"></i>
+    </a>
+
+    <a href="./portfolio/mobilidade/citabc.html" class="link-card">
+      <div class="link-content">
+        <i class="fa-solid fa-train-subway link-icon"></i>
+        <div class="link-text">
+          <span class="link-label">CIT ABC — O Metrô do ABC</span>
+          <span class="link-sub">Proposta de empresa estatal intermunicipal e mapa</span>
+        </div>
+      </div>
+      <i class="fa-solid fa-chevron-right arrow-icon"></i>
+    </a>
+  </div>
+
+</div>
+
+<!-- RODAPÉ -->
+<footer class="links-footer">
+  &copy; 2026 <a href="https://wesley.clzns.co">Wesley Café Calazans</a> | Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
