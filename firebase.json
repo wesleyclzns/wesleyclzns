@@ -1,6 +1,7 @@
 {
   "hosting": {
     "target": "wesleyclzns",
+    "cleanUrls": true,
     "public": "public",
     "ignore": [
       "firebase.json",
@@ -15,3 +16,4 @@
     ]
   }
 }
+

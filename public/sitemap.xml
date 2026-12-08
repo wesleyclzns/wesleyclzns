@@ -1,41 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Home -->
   <url>
     <loc>https://wesley.clzns.co/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
-
-  <!-- Links -->
   <url>
-    <loc>https://wesley.clzns.co/links.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <loc>https://wesley.clzns.co/links</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
-
-  <!-- Portfolio / Projetos de Lei -->
   <url>
     <loc>https://wesley.clzns.co/portfolio/regulatorio/maua_projetos_lei.html</loc>
     <lastmod>2026-10-29</lastmod>
   </url>
-
-  <!-- Portfolio / Plano Diretor Mauá -->
   <url>
     <loc>https://wesley.clzns.co/portfolio/regulatorio/revisao-pd-maua.html</loc>
     <lastmod>2026-10-29</lastmod>
   </url>
-
-  <!-- Portfolio / CITABC -->
   <url>
     <loc>https://wesley.clzns.co/portfolio/mobilidade/citabc.html</loc>
     <lastmod>2026-10-29</lastmod>
   </url>
-
-  <!-- Portfolio / TFG -->
   <url>
     <loc>https://wesley.clzns.co/portfolio/tfg/fau-uam.html</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
-
 </urlset>
